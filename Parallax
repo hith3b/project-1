@@ -1,0 +1,22 @@
+
+function main(){
+
+}
+
+function background(){
+    let ground = new Rectangle(getWidth(), getHeight() * .28); // create ground
+    ground.setPosition(0, getHeight() * .72);
+    ground.setColor("green");
+    add(ground);
+
+    let sky = new Rectangle(getWidth(), getHeight() * .75); // create sky
+    sky.setPosition(0,0);
+    sky.setColor("blue");
+    add(sky);
+
+    let road = new Rectangle(getWidth(), getHeight() * .25);
+    road.setPosition(0, getHeight() * .75);
+    road.setColor("black");
+    add(road);
+}
+main();
